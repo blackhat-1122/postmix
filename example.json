@@ -1,0 +1,65 @@
+{
+  "brand": "Example Coffee",
+  "ideas": [
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "reel",
+      "hook": "How to read a roast date"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "carousel",
+      "hook": "Why the same beans taste different at home"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "reel",
+      "hook": "A morning at the cupping table"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "carousel",
+      "hook": "What your grinder changes"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "product",
+      "format": "reel",
+      "hook": "Meet our tasting box"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "carousel",
+      "hook": "How to store beans after opening"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "reel",
+      "hook": "The simplest way to compare two brews"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "carousel",
+      "hook": "What a washed coffee tastes like"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "brand",
+      "format": "reel",
+      "hook": "A barista shows how to rinse a filter"
+    },
+    {
+      "brand": "Example Coffee",
+      "kind": "product",
+      "format": "carousel",
+      "hook": "Inside the starter brew kit"
+    }
+  ]
+}
